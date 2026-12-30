@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Driftspan</title><link rel="icon" href="data:,">
+  <script type="module" crossorigin src="/drift-span/assets/index-BiH-JT1F.js"></script>
+  <link rel="stylesheet" crossorigin href="/drift-span/assets/index-B2GnYcMy.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="veil"></div>
+<div id="hud" hidden>
+  <div class="top"><span id="level-name"></span><div class="track"><i id="progress"></i><span id="marks"></span></div><span class="count"><i></i><span id="shards"></span></span><span id="clock"></span></div>
+  <div class="gauges">
+    <div class="gauge" id="hull"><b data-t="hull"></b><div><i></i></div></div>
+    <div class="gauge" id="energy"><b data-t="energy"></b><span class="pips"><u><i></i></u><u><i></i></u><u><i></i></u></span></div>
+    <div class="gauge" id="fuel"><b data-t="fuel"></b><div><i></i></div></div>
+    <div class="gauge" id="oxygen"><b data-t="oxygen"></b><div><i></i></div></div>
+    <div class="gauge" id="speed"><b data-t="speed"></b><div><i></i></div></div>
+  </div>
+  <div id="flow" hidden><strong></strong><span data-t="flow"></span><div><i></i></div></div>
+  <p id="pop" aria-hidden="true"></p>
+  <p id="hint" role="status"></p>
+</div>
+<section id="map" hidden>
+  <header><div><h1>Driftspan</h1><p data-t="tagline"></p></div><nav id="options"></nav></header>
+  <div id="nodes"></div>
+  <div id="card"></div>
+</section>
+<main id="panel" hidden></main>
+</body>
+</html>
