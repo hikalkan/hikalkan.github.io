@@ -1,32 +1,46 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Driftspan</title><link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-CePLSUEH.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B2GnYcMy.css">
+  <script type="module" crossorigin src="./assets/index-BTAPChAO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cekmph2I.css">
 </head>
 <body>
 <canvas id="view"></canvas>
+<div id="boot"><h1>Driftspan</h1><div><i></i></div><p role="status"></p></div>
+<section id="ready" hidden><h1>Driftspan</h1><p data-t="tagline"></p><div class="caps"></div><strong></strong><small data-t="toMenu"></small></section>
 <div id="veil"></div>
 <div id="hud" hidden>
   <div class="top"><span id="level-name"></span><div class="track"><i id="progress"></i><span id="marks"></span></div><span class="count"><i></i><span id="shards"></span></span><span id="clock"></span></div>
   <div class="gauges">
     <div class="gauge" id="hull"><b data-t="hull"></b><div><i></i></div></div>
     <div class="gauge" id="energy"><b data-t="energy"></b><span class="pips"><u><i></i></u><u><i></i></u><u><i></i></u></span></div>
-    <div class="gauge" id="fuel"><b data-t="fuel"></b><div><i></i></div></div>
-    <div class="gauge" id="oxygen"><b data-t="oxygen"></b><div><i></i></div></div>
-    <div class="gauge" id="speed"><b data-t="speed"></b><div><i></i></div></div>
+    <div class="gauge" id="supply"><b data-t="supply"></b><div><i></i></div></div>
   </div>
+  <div id="hunt" hidden><b data-t="warden"></b><div><i></i></div></div>
   <div id="flow" hidden><strong></strong><span data-t="flow"></span><div><i></i></div></div>
   <p id="pop" aria-hidden="true"></p>
   <p id="hint" role="status"></p>
 </div>
+<div id="duel" hidden>
+  <div class="top"><div class="track"><i></i><i></i></div></div>
+  <div class="half"><b data-t="player1"></b><strong class="place"></strong><p class="note" role="status"></p><span class="tally"></span><div class="gauge"><div><i></i></div></div></div>
+  <div class="half"><b data-t="player2"></b><strong class="place"></strong><p class="note" role="status"></p><span class="tally"></span><div class="gauge"><div><i></i></div></div></div>
+  <span class="score"></span><strong class="countdown" role="status"></strong>
+</div>
+<div id="touch" hidden><div id="stick"><i></i></div><b class="thumb">✥</b><b class="leap">⤒</b><button id="halt">❚❚</button></div>
+<section id="menu" hidden>
+  <h1>Driftspan</h1><p data-t="tagline"></p>
+  <nav></nav>
+  <footer></footer>
+</section>
 <section id="map" hidden>
-  <header><div><h1>Driftspan</h1><p data-t="tagline"></p></div><nav id="options"></nav></header>
+  <header><nav><button id="back"></button><h1 id="map-title"></h1></nav><nav id="options"></nav></header>
   <div id="nodes"></div>
   <div id="card"></div>
 </section>
-<main id="panel" hidden></main>
+<main id="panel" hidden></main>
+<dialog id="sheet"></dialog>
 </body>
 </html>
