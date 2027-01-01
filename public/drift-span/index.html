@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Driftspan</title><link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BTAPChAO.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Cekmph2I.css">
+  <script type="module" crossorigin src="./assets/index-D-j1m_j4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cnh737mB.css">
 </head>
 <body>
 <canvas id="view"></canvas>
@@ -14,6 +14,7 @@
 <div id="hud" hidden>
   <div class="top"><span id="level-name"></span><div class="track"><i id="progress"></i><span id="marks"></span></div><span class="count"><i></i><span id="shards"></span></span><span id="clock"></span></div>
   <div class="gauges">
+    <div class="gauge" id="lives"><b data-t="lives"></b><span></span></div>
     <div class="gauge" id="hull"><b data-t="hull"></b><div><i></i></div></div>
     <div class="gauge" id="energy"><b data-t="energy"></b><span class="pips"><u><i></i></u><u><i></i></u><u><i></i></u></span></div>
     <div class="gauge" id="supply"><b data-t="supply"></b><div><i></i></div></div>
@@ -37,7 +38,8 @@
 </section>
 <section id="map" hidden>
   <header><nav><button id="back"></button><h1 id="map-title"></h1></nav><nav id="options"></nav></header>
-  <div id="nodes"></div>
+  <nav id="worlds"></nav>
+  <div id="chart"></div>
   <div id="card"></div>
 </section>
 <main id="panel" hidden></main>
