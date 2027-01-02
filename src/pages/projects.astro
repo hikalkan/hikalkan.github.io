@@ -7,6 +7,7 @@ import { getProjects } from '../lib/content';
 
 const projects = await getProjects();
 const active = projects.filter((p) => p.data.status === 'active');
+const games = projects.filter((p) => p.data.status === 'game');
 const past = projects.filter((p) => p.data.status === 'past');
 const oldies = projects.filter((p) => p.data.status === 'oldies');
 ---
@@ -20,6 +21,14 @@ const oldies = projects.filter((p) => p.data.status === 'oldies');
     <h2 class="mb-6 text-xl font-semibold tracking-tight">Active</h2>
     <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {active.map((project) => <ProjectCard project={project} />)}
+    </div>
+  </section>
+
+  <section class="mt-20">
+    <h2 class="text-xl font-semibold tracking-tight">Games</h2>
+    <p class="mt-2 mb-6 text-muted">Free games you can play in the browser.</p>
+    <div class="grid gap-5 sm:grid-cols-2">
+      {games.map((project) => <ProjectCard project={project} />)}
     </div>
   </section>
 

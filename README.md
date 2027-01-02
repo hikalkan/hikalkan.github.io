@@ -22,7 +22,7 @@ Most content lives in YAML files under `src/data`, validated by the schemas in `
 | --- | --- |
 | `src/data/talks.yaml` | Talks. Add new ones at the top. `topics` must be keys from `src/lib/taxonomy.ts`. |
 | `src/data/articles.yaml` | Articles. The source badge is derived from the URL. |
-| `src/data/projects.yaml` | Projects (`active`, `past` or `oldies`). |
+| `src/data/projects.yaml` | Projects (`active`, `game`, `past` or `oldies`). |
 | `src/data/books.yaml` | Books. |
 | `src/data/gallery.yaml` | Conference photos. `talk` must be an id from `talks.yaml`. |
 | `src/data/speaker-kit.ts` | Bios and talk abstracts for the speaker kit page. |

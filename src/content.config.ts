@@ -50,7 +50,7 @@ const projects = defineCollection({
     description: z.string().optional(),
     role: z.string().optional(),
     image: z.string().optional(),
-    status: z.enum(['active', 'past', 'oldies']),
+    status: z.enum(['active', 'game', 'past', 'oldies']),
     links: z.array(link).default([]),
   }),
 });

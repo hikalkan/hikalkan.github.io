@@ -1,4 +1,4 @@
-# status: active | past | oldies
+# status: active | game | past | oldies
 # image: file name in src/assets/images
 
 - id: volobox
@@ -29,6 +29,25 @@
   status: active
   links:
     - { label: Website, url: "https://aspnetzero.com/", kind: website }
+
+- id: noname-soccer
+  order: 10
+  name: Noname Soccer
+  description: An 11 v 11 arcade football game that runs in the browser. Play a quick match or a cup, or share the pitch with a friend.
+  image: noname-soccer-screenshot.jpg
+  status: game
+  links:
+    - { label: Play, url: "https://nonamesoccer.com/", kind: website }
+    - { label: Source code, url: "https://github.com/hikalkan/noname-soccer", kind: source }
+
+- id: driftspan
+  order: 11
+  name: Driftspan
+  description: Fly a small ship along roads that hang in the void. 30 roads in 6 worlds, and split-screen races for two players.
+  image: driftspan-screenshot.jpg
+  status: game
+  links:
+    - { label: Play, url: "https://halilibrahimkalkan.com/drift-span/", kind: website }
 
 - id: aspnet-boilerplate
   order: 4
